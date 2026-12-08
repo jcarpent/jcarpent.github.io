@@ -9,7 +9,7 @@ nav: false
 This page lists the research papers for the article study of the [MVA Robotics class](/teaching/). The study accounts for 75% of the final grade and can be completed individually or in pairs. You will need to select three papers from the list below, ranked by preference. Each paper can be studied by at most two projects, and papers are assigned on a first-come, first-served basis. You are expected to understand your paper, then either reimplement it or try extending it. The work is presented through a poster and a report:
 
 - **Poster:** A1 format, presented at the poster session on **3 December 2026, 09:00–12:00** at [Inria Paris, 48 rue Barrault](https://www.google.com/maps/search/?api=1&query=Inria+Paris+48+rue+Barrault+75013+Paris). Tip: you can easily print an A1 poster on eight A4 sheets and tape them together.
-- **Report:** 5–8 pages, due by **18 December 2026**. We will provide a LaTeX template.
+- **Report:** 5–8 pages, due by **18 December 2026**. The project report template is available as a [PDF preview]({{ '/assets/pdf/mva-robotics-template.pdf' | relative_url }}) and a [LaTeX source archive (ZIP)]({{ '/assets/zip/mva-robotics-template.zip' | relative_url }}).
 
 **Sending your choice:** please email your three ranked papers to [justin.carpentier@inria.fr](mailto:justin.carpentier@inria.fr), [yann.dubois-de-mont-marin@inria.fr](mailto:yann.dubois-de-mont-marin@inria.fr) and [theotime.le-hellard@inria.fr](mailto:theotime.le-hellard@inria.fr) by **Monday 9 November 2026**, using the template below. Pairs only need to send one email.
 
