@@ -29,11 +29,11 @@ The class covers nine complementary topics, connecting the mathematical foundati
 6. **Perception and estimation (S. Bonnabel)** ([slides](https://mybox.inria.fr/f/cdca3a3581d4492ca836/?dl=1)): estimating a robot's state and surroundings from noisy sensor measurements. We introduce sensor fusion, Kalman and extended Kalman filtering, and their use in localization, visual–inertial odometry, and simultaneous localization and mapping (SLAM).
 7. **Reinforcement learning for robotics (T. Le Hellard)** ([slides](https://mybox.inria.fr/f/a7b19921fc834c7d9721/?dl=1)): learning control policies through interaction and reward. Topics include policy and value functions, policy optimization, reward design, and the challenges of transferring policies from simulation to physical robots, including robustness and domain randomization.
 8. **Responsible robotics (P.-B. Wieber)** ([slides](https://mybox.inria.fr/f/a0ed6cd6d2014d4ca56e/?dl=1)): examining the ethical responsibilities of robotics research and deployment. Discussions address human oversight, safety and robustness, accountability, and the societal and environmental consequences of autonomous systems.
-9. **World models and vision–language–action models (J. Carpentier and T. Le Hellard):** learning predictive models of the environment and policies that connect visual observations and language instructions to robot actions. We discuss how world models can support planning, how vision–language–action (VLA) models can support instruction following, and the challenges of generalization, physical grounding, and evaluation.
+9. **Vision–language–action models and world models** — Guest lecture by **Shizhe Chen**, an embodied AI researcher at Willow. We explore how vision–language–action models (VLAs) turn visual observations and language instructions into robot actions, and how world models (WMs) help robots plan by predicting the outcomes of those actions.
 
 ### Class locations and schedule
 
-Classes will take place mainly at **[Mines de Paris][mines-map]**, from **09:00 to 12:00 (Paris time)** on the dates below. The exam (poster session) on **3 December** will take place at **[Inria Paris, 48 rue Barrault][inria-map]**. The session on 10 December will take place at the **[Maison des Mines, rue Saint-Jacques][maison-map]**. Rooms with limited seating are marked in the table; the other rooms are larger.
+Classes take place mainly at **[Mines de Paris][mines-map]**, from **09:00 to 12:00 (Paris time)** on the dates below. The exam (poster session) on **3 December** took place at **[Inria Paris, 48 rue Barrault][inria-map]**. Shizhe Chen’s guest lecture on **Thursday, 17 December** will take place at the **[Maison des Mines, rue Saint-Jacques][maison-map]**. Rooms with limited seating are marked in the table.
 
 <div class="class-schedule" role="region" aria-label="Class locations and schedule" tabindex="0" markdown="0">
   <table role="table" aria-label="Class locations and schedule for 2026">
@@ -108,7 +108,7 @@ Classes will take place mainly at **[Mines de Paris][mines-map]**, from **09:00 
         <td role="cell"><span class="class-schedule-label" aria-hidden="true">Location: </span> <span><a href="https://www.google.com/maps/search/?api=1&query=Inria+Paris+48+rue+Barrault+75013+Paris">Inria Paris</a></span></td>
       </tr>
       <tr role="row">
-        <th scope="row" role="rowheader">10 December</th>
+        <th scope="row" role="rowheader">17 December <span class="class-schedule-note">Guest lecture by Shizhe Chen</span></th>
         <td role="cell"><span class="class-schedule-label" aria-hidden="true">Time (Paris): </span> <span>09:00–12:00</span></td>
         <td role="cell"><span class="class-schedule-label" aria-hidden="true">Room: </span> <span>MDM_F <span class="class-schedule-note">Limited seats: 48</span></span></td>
         <td role="cell"><span class="class-schedule-label" aria-hidden="true">Location: </span> <span><a href="https://www.google.com/maps/search/?api=1&query=Maison+des+Mines+rue+Saint-Jacques+Paris">Maison des Mines, rue Saint-Jacques</a></span></td>
